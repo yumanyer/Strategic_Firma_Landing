@@ -143,7 +143,7 @@
       for (const item of navItems) observer.observe(item.section);
     };
 
-    observeSections();
+    window.requestAnimationFrame(observeSections);
 
     window.addEventListener("resize", () => {
       if (resizeFrame) return;
